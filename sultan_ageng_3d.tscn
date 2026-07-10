@@ -1,0 +1,76 @@
+[gd_scene format=3 uid="uid://t8xwdbim7vnx"]
+
+[ext_resource type="Texture2D" uid="uid://cmukgxx1qh6e3" path="res://jalanforest.png" id="3_hrwfq"]
+[ext_resource type="PackedScene" uid="uid://yek3maowbjfr" path="res://SultanAgengTirtayasa.glb" id="3_rax14"]
+[ext_resource type="Script" uid="uid://rnruvc8423se" path="res://sultan_ageng_tirtayasa.gd" id="4_m5b65"]
+[ext_resource type="Texture2D" uid="uid://bjxodfps51258" path="res://forest2.png" id="4_rax14"]
+[ext_resource type="Texture2D" uid="uid://bcrw4yyk03qkk" path="res://kembali.png" id="5_qcght"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_0dscg"]
+albedo_texture = ExtResource("3_hrwfq")
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_bdesk"]
+
+[sub_resource type="Environment" id="Environment_u15l4"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ng411"]
+albedo_texture = ExtResource("4_rax14")
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_4vk4k"]
+load_path = "res://.godot/imported/forest2.png-36205264a0efd507068c6493c9c6b93f.s3tc.ctex"
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_1uuo4"]
+albedo_texture = SubResource("CompressedTexture2D_4vk4k")
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_ncyv3"]
+material = SubResource("StandardMaterial3D_1uuo4")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_bdesk"]
+albedo_texture = ExtResource("4_rax14")
+
+[sub_resource type="QuadMesh" id="QuadMesh_u15l4"]
+size = Vector2(10, 6)
+
+[node name="SultanAgeng_3D" type="Node3D" unique_id=716331543]
+
+[node name="Camera3D" type="Camera3D" parent="." unique_id=1872555186]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.05530107, 1.2017068, 2.0666845)
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=744500285]
+transform = Transform3D(1, 0, 0, 0, 0.70710677, 0.70710677, 0, -0.70710677, 0.70710677, 0, 0, 0)
+light_energy = 1.5
+
+[node name="SultanAgengTirtayasa" parent="." unique_id=1663320610 instance=ExtResource("3_rax14")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.9844487, 0)
+script = ExtResource("4_m5b65")
+
+[node name="jalan" type="MeshInstance3D" parent="." unique_id=1646613331]
+transform = Transform3D(7, 0, 0, 0, 0.7, 0, 0, 0, 7, -0.0004541874, -0.007734418, 0.0029969215)
+material_override = SubResource("StandardMaterial3D_0dscg")
+mesh = SubResource("PlaneMesh_bdesk")
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=981450119]
+environment = SubResource("Environment_u15l4")
+
+[node name="hutan" type="MeshInstance3D" parent="." unique_id=1412984270]
+transform = Transform3D(15, 1.509958e-07, -6.600236e-14, 0, -4.371139e-08, -10, -2.264937e-06, 1, -4.371139e-07, 0.35703725, 6.487106, -6.501762)
+visible = false
+material_override = SubResource("StandardMaterial3D_ng411")
+mesh = SubResource("PlaneMesh_ncyv3")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=838604763]
+transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, 0.03361118, 3.760926, -1.7900934)
+material_override = SubResource("StandardMaterial3D_bdesk")
+mesh = SubResource("QuadMesh_u15l4")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1383081502]
+
+[node name="Back" type="TextureButton" parent="CanvasLayer" unique_id=1906140262]
+offset_left = 4.0
+offset_right = 190.61655
+offset_bottom = 85.0
+texture_normal = ExtResource("5_qcght")
+ignore_texture_size = true
+stretch_mode = 0
+
+[connection signal="pressed" from="CanvasLayer/Back" to="SultanAgengTirtayasa" method="_on_back_pressed"]

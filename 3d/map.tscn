@@ -1,0 +1,78 @@
+[gd_scene format=3 uid="uid://cljl3hevcao7"]
+
+[ext_resource type="Texture2D" uid="uid://doqycrbqt6u3f" path="res://maphindu.png" id="1_iw27f"]
+[ext_resource type="Texture2D" uid="uid://3lh8j8geneum" path="res://kutai.png" id="2_71pa8"]
+[ext_resource type="Texture2D" uid="uid://c3kkwir1a7xmu" path="res://tarumanegara.png" id="3_05x41"]
+[ext_resource type="Texture2D" uid="uid://dekhgyck002hg" path="res://singhasari.png" id="4_gqbix"]
+[ext_resource type="Texture2D" uid="uid://b35213hpqdr1t" path="res://majapahit.png" id="5_oysan"]
+[ext_resource type="Texture2D" uid="uid://cc38ayeq8l6f3" path="res://exit.png" id="6_sb2pt"]
+
+[node name="Map" type="Control" unique_id=1492027811]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Background" type="TextureRect" parent="." unique_id=129534070]
+layout_mode = 0
+offset_right = 1152.0
+offset_bottom = 647.0
+texture = ExtResource("1_iw27f")
+expand_mode = 1
+
+[node name="Control" type="Control" parent="." unique_id=995190150]
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Kutai" type="TextureButton" parent="Control" unique_id=1159457224]
+layout_mode = 0
+offset_left = 180.0
+offset_top = 136.0
+offset_right = 422.0
+offset_bottom = 293.0
+texture_normal = ExtResource("2_71pa8")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="Tarumanegara" type="TextureButton" parent="Control" unique_id=1210582199]
+layout_mode = 0
+offset_left = 689.0
+offset_top = 118.0
+offset_right = 963.0
+offset_bottom = 318.0
+texture_normal = ExtResource("3_05x41")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="Singhasari" type="TextureButton" parent="Control" unique_id=558658591]
+layout_mode = 0
+offset_left = 247.0
+offset_top = 354.0
+offset_right = 436.0
+offset_bottom = 526.0
+texture_normal = ExtResource("4_gqbix")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="Majapahit" type="TextureButton" parent="Control" unique_id=235730615]
+layout_mode = 0
+offset_left = 740.0
+offset_top = 335.0
+offset_right = 923.0
+offset_bottom = 527.0
+texture_normal = ExtResource("5_oysan")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="Back" type="TextureButton" parent="Control" unique_id=977242836]
+layout_mode = 0
+offset_left = 1020.0
+offset_top = 517.0
+offset_right = 1129.0
+offset_bottom = 629.0
+texture_normal = ExtResource("6_sb2pt")
+ignore_texture_size = true
+stretch_mode = 0

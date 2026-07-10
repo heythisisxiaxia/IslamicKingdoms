@@ -1,0 +1,31 @@
+[gd_scene format=3 uid="uid://codcs2gsurck2"]
+
+[ext_resource type="PackedScene" uid="uid://dyepso3iypc0g" path="res://rajakudungga.glb" id="1_0xm2m"]
+[ext_resource type="Texture2D" uid="uid://dtyyobav7udag" path="res://hutan.png" id="1_h2yge"]
+[ext_resource type="PackedScene" uid="uid://nboewyfglb0y" path="res://rajaaswawarman.glb" id="2_h2yge"]
+
+[sub_resource type="PanoramaSkyMaterial" id="PanoramaSkyMaterial_0xm2m"]
+panorama = ExtResource("1_h2yge")
+
+[sub_resource type="Sky" id="Sky_h2yge"]
+sky_material = SubResource("PanoramaSkyMaterial_0xm2m")
+
+[sub_resource type="Environment" id="Environment_1bvp3"]
+background_mode = 2
+sky = SubResource("Sky_h2yge")
+
+[sub_resource type="BoxMesh" id="BoxMesh_7dm0k"]
+
+[node name="Main" type="Node3D" unique_id=1993079427]
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=2042794340]
+environment = SubResource("Environment_1bvp3")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=1322765786]
+mesh = SubResource("BoxMesh_7dm0k")
+
+[node name="rajakudungga" parent="." unique_id=1743971813 instance=ExtResource("1_0xm2m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 1, -1)
+
+[node name="rajaaswawarman" parent="." unique_id=829995300 instance=ExtResource("2_h2yge")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 1, -1)

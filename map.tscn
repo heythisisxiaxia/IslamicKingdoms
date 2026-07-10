@@ -1,0 +1,104 @@
+[gd_scene format=3 uid="uid://cljl3hevcao7"]
+
+[ext_resource type="Script" uid="uid://xcoe11ero70w" path="res://map.gd" id="1_71pa8"]
+[ext_resource type="Texture2D" uid="uid://g63axqqt3yu8" path="res://mapislam.png" id="2_05x41"]
+[ext_resource type="Texture2D" uid="uid://bsu2qe8dj4nod" path="res://istanapasai.png" id="3_gqbix"]
+[ext_resource type="Texture2D" uid="uid://dmcuw85xbf5fu" path="res://istanamalaka.png" id="4_oysan"]
+[ext_resource type="Texture2D" uid="uid://b2bj87oecxa8p" path="res://istanademak.png" id="5_sb2pt"]
+[ext_resource type="Texture2D" uid="uid://fgxc85y0burd" path="res://istanamataramislam.png" id="6_0t07s"]
+[ext_resource type="Texture2D" uid="uid://cc38ayeq8l6f3" path="res://exit.png" id="6_sb2pt"]
+[ext_resource type="Texture2D" uid="uid://cyrso3q16v2w5" path="res://istanabanten.png" id="7_6qsgm"]
+
+[node name="Map" type="Control" unique_id=1492027811]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_71pa8")
+
+[node name="Background" type="TextureRect" parent="." unique_id=129534070]
+layout_mode = 0
+offset_top = -8.0
+offset_right = 1152.0
+offset_bottom = 653.0
+texture = ExtResource("2_05x41")
+expand_mode = 1
+
+[node name="Control" type="Control" parent="." unique_id=995190150]
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="SamuderaPasai" type="TextureButton" parent="Control" unique_id=1159457224]
+layout_mode = 0
+offset_left = 106.0
+offset_top = 139.0
+offset_right = 346.0
+offset_bottom = 295.0
+texture_normal = ExtResource("3_gqbix")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="Malaka" type="TextureButton" parent="Control" unique_id=1210582199]
+layout_mode = 0
+offset_left = 470.0
+offset_top = 168.0
+offset_right = 702.9
+offset_bottom = 338.0
+texture_normal = ExtResource("4_oysan")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="Demak" type="TextureButton" parent="Control" unique_id=558658591]
+layout_mode = 0
+offset_left = 816.0
+offset_top = 128.0
+offset_right = 1064.339
+offset_bottom = 350.0
+texture_normal = ExtResource("5_sb2pt")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="MataramIslam" type="TextureButton" parent="Control" unique_id=235730615]
+layout_mode = 0
+offset_left = 280.0
+offset_top = 361.0
+offset_right = 472.0
+offset_bottom = 560.91754
+texture_normal = ExtResource("6_0t07s")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="Banten" type="TextureButton" parent="Control" unique_id=80913119]
+layout_mode = 0
+offset_left = 662.0
+offset_top = 386.0
+offset_right = 894.9
+offset_bottom = 556.0
+texture_normal = ExtResource("7_6qsgm")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="Back" type="TextureButton" parent="Control" unique_id=977242836]
+layout_mode = 0
+offset_left = 1020.0
+offset_top = 517.0
+offset_right = 1129.0
+offset_bottom = 629.0
+texture_normal = ExtResource("6_sb2pt")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="TextureButton" type="TextureButton" parent="Control" unique_id=1908445456]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[connection signal="pressed" from="Control/SamuderaPasai" to="." method="_on_samudera_pasai_pressed"]
+[connection signal="pressed" from="Control/Malaka" to="." method="_on_malaka_pressed"]
+[connection signal="pressed" from="Control/Demak" to="." method="_on_demak_pressed"]
+[connection signal="pressed" from="Control/MataramIslam" to="." method="_on_mataram_islam_pressed"]
+[connection signal="pressed" from="Control/Banten" to="." method="_on_banten_pressed"]
+[connection signal="pressed" from="Control/Back" to="." method="_on_back_pressed"]

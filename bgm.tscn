@@ -1,0 +1,7 @@
+[gd_scene format=3 uid="uid://cf7wbqxuieh6s"]
+
+[ext_resource type="AudioStream" uid="uid://bx0epxwgfxn3t" path="res://Upbeat Jungle Music .mp3" id="1_l7bcd"]
+
+[node name="BGM" type="AudioStreamPlayer" unique_id=1734166913]
+stream = ExtResource("1_l7bcd")
+autoplay = true

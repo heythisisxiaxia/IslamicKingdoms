@@ -1,0 +1,57 @@
+[gd_scene format=3 uid="uid://bkt7oegnvvgpx"]
+
+[ext_resource type="Script" uid="uid://dogahrebupnsq" path="res://option_demak.gd" id="1_rpwbr"]
+[ext_resource type="Texture2D" uid="uid://sxm1jkcexfbb" path="res://forest1.png" id="2_pvbqm"]
+[ext_resource type="Texture2D" uid="uid://bpcfmg65e7br" path="res://patahicon.png" id="3_pvbqm"]
+[ext_resource type="Texture2D" uid="uid://bxutbb1x21bkl" path="res://istanaicon.png" id="4_j8i8d"]
+[ext_resource type="Texture2D" uid="uid://cc38ayeq8l6f3" path="res://exit.png" id="5_7afta"]
+
+[node name="OptionDemak" type="Control" unique_id=1144871760]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_rpwbr")
+
+[node name="Background" type="TextureRect" parent="." unique_id=1814152843]
+layout_mode = 0
+offset_right = 1152.0
+offset_bottom = 648.0
+texture = ExtResource("2_pvbqm")
+expand_mode = 1
+
+[node name="Agung" type="TextureButton" parent="." unique_id=368674135]
+layout_mode = 0
+offset_left = 99.0
+offset_top = 149.0
+offset_right = 562.0
+offset_bottom = 440.0
+texture_normal = ExtResource("3_pvbqm")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="Istana" type="TextureButton" parent="." unique_id=640984403]
+layout_mode = 0
+offset_left = 689.0
+offset_top = 225.0
+offset_right = 1010.0
+offset_bottom = 366.0
+texture_normal = ExtResource("4_j8i8d")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="Back" type="TextureButton" parent="." unique_id=2004728724]
+layout_mode = 0
+offset_left = 971.0
+offset_top = 514.0
+offset_right = 1089.0
+offset_bottom = 625.0
+texture_normal = ExtResource("5_7afta")
+ignore_texture_size = true
+stretch_mode = 0
+
+[connection signal="pressed" from="Agung" to="." method="_on_agung_pressed"]
+[connection signal="pressed" from="Istana" to="." method="_on_istana_pressed"]
+[connection signal="pressed" from="Back" to="." method="_on_back_pressed"]

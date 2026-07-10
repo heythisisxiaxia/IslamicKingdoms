@@ -1,0 +1,10 @@
+#Mon Jun 08 23:09:18 WIB 2026
+base.0=C\:\\Users\\user\\Documents\\IslamicKingdoms\\android\\build\\build\\intermediates\\dex\\standardDebug\\mergeExtDexStandardDebug\\classes.dex
+base.1=C\:\\Users\\user\\Documents\\IslamicKingdoms\\android\\build\\build\\intermediates\\dex\\standardDebug\\mergeProjectDexStandardDebug\\0\\classes.dex
+base.2=C\:\\Users\\user\\Documents\\IslamicKingdoms\\android\\build\\build\\intermediates\\dex\\standardDebug\\mergeProjectDexStandardDebug\\6\\classes.dex
+path.0=classes.dex
+path.1=0/classes.dex
+path.2=6/classes.dex
+renamed.0=classes.dex
+renamed.1=classes2.dex
+renamed.2=classes3.dex

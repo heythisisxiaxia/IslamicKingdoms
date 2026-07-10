@@ -1,0 +1,92 @@
+[gd_scene format=3 uid="uid://cls3ksntrcpmh"]
+
+[ext_resource type="Script" uid="uid://bcshj03dbm7ma" path="res://cerita_banten.gd" id="1_salig"]
+[ext_resource type="Texture2D" uid="uid://c10aq1dgu24ja" path="res://background1.png" id="2_0rj64"]
+[ext_resource type="FontFile" uid="uid://7yrn8ms1didl" path="res://Baloo-Regular.ttf" id="3_aebu0"]
+[ext_resource type="Texture2D" uid="uid://dtwh3658egje0" path="res://bunnytalk2-1.png" id="4_sja6g"]
+[ext_resource type="Texture2D" uid="uid://dik4fv4w73ym1" path="res://lanjut.png" id="5_l5yvy"]
+[ext_resource type="Texture2D" uid="uid://bcrw4yyk03qkk" path="res://kembali.png" id="6_l6cto"]
+
+[node name="CeritaBanten" type="Control" unique_id=1915196568]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_salig")
+
+[node name="Background" type="TextureRect" parent="." unique_id=446939272]
+layout_mode = 0
+offset_right = 1152.0
+offset_bottom = 648.0
+texture = ExtResource("2_0rj64")
+expand_mode = 1
+
+[node name="Teks" type="Label" parent="." unique_id=1488051181]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.45100003
+anchor_top = 0.89500004
+anchor_right = 0.45100003
+anchor_bottom = 0.89500004
+offset_left = -338.55206
+offset_top = -47.960022
+offset_right = 381.44794
+offset_bottom = 14.039978
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0.25882354, 0.2627451, 0.019607844, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("3_aebu0")
+theme_override_font_sizes/font_size = 25
+horizontal_alignment = 1
+
+[node name="Ruru" type="TextureButton" parent="." unique_id=185419331]
+layout_mode = 0
+offset_left = 859.0
+offset_top = 276.0
+offset_right = 1123.0
+offset_bottom = 659.0
+texture_normal = ExtResource("4_sja6g")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="TalkTimer" type="Timer" parent="Ruru" unique_id=996086210]
+wait_time = 0.2
+
+[node name="Pop" type="TextureRect" parent="." unique_id=1182434250]
+custom_minimum_size = Vector2(150, 150)
+layout_mode = 1
+anchors_preset = -1
+offset_left = 361.0
+offset_right = 778.0
+offset_bottom = 442.0
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Lanjut" type="TextureButton" parent="." unique_id=1630784892]
+layout_mode = 0
+offset_left = 976.0
+offset_top = 11.0
+offset_right = 1140.0
+offset_bottom = 102.0
+texture_normal = ExtResource("5_l5yvy")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="Kembali" type="TextureButton" parent="." unique_id=1551084222]
+layout_mode = 0
+offset_left = 18.0
+offset_top = 11.0
+offset_right = 204.0
+offset_bottom = 102.0
+texture_normal = ExtResource("6_l6cto")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="DialogueSound" type="AudioStreamPlayer2D" parent="." unique_id=1937185713]
+
+[connection signal="pressed" from="Ruru" to="." method="_on_ruru_pressed"]
+[connection signal="pressed" from="Lanjut" to="." method="_on_lanjut_pressed"]
+[connection signal="pressed" from="Kembali" to="." method="_on_kembali_pressed"]

@@ -1,0 +1,149 @@
+[gd_scene format=3 uid="uid://gff2f37suw62"]
+
+[ext_resource type="Script" uid="uid://bvhfdmahpujxs" path="res://main_menu_control.gd" id="1_1528r"]
+[ext_resource type="Texture2D" uid="uid://sxm1jkcexfbb" path="res://forest1.png" id="1_ai62s"]
+[ext_resource type="Texture2D" uid="uid://d4kmhgrakei8" path="res://bunny.png" id="3_1528r"]
+[ext_resource type="Texture2D" uid="uid://b2by3be42f6l6" path="res://judulfix.png" id="3_lkswk"]
+[ext_resource type="Script" uid="uid://ctpwt20ldfmiq" path="res://bunny.gd" id="4_gjx2a"]
+[ext_resource type="Texture2D" uid="uid://cyc5j7w0cnub5" path="res://bunnyhello.png" id="5_10wsy"]
+[ext_resource type="Texture2D" uid="uid://c2s6fth41bait" path="res://start.png" id="5_42c8i"]
+[ext_resource type="Texture2D" uid="uid://clgovp5cph6wf" path="res://explore.png" id="6_mi1ux"]
+[ext_resource type="Texture2D" uid="uid://c1ogancj587l4" path="res://bunnyexcited.png" id="7_42c8i"]
+[ext_resource type="Texture2D" uid="uid://tsiry2j06qhd" path="res://setting.png" id="7_lkswk"]
+[ext_resource type="Texture2D" uid="uid://dyf0ifsmnohp4" path="res://bunnysad.png" id="8_mi1ux"]
+[ext_resource type="Texture2D" uid="uid://d38edlqbx2rir" path="res://music.png" id="8_xygk0"]
+[ext_resource type="Texture2D" uid="uid://bfodhjqollaur" path="res://bunnyeat.png" id="9_lkswk"]
+[ext_resource type="Texture2D" uid="uid://cn8fogf5mlgiu" path="res://sound.png" id="9_t6ma8"]
+[ext_resource type="Texture2D" uid="uid://cc38ayeq8l6f3" path="res://exit.png" id="11_gjx2a"]
+
+[node name="MainMenuControl" type="Control" unique_id=824002538]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_1528r")
+
+[node name="Background" type="TextureRect" parent="." unique_id=119243539]
+layout_mode = 0
+offset_right = 1158.4952
+offset_bottom = 652.0
+mouse_filter = 2
+texture = ExtResource("1_ai62s")
+expand_mode = 1
+
+[node name="Control" type="Control" parent="." unique_id=1919761959]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="Judul" type="TextureRect" parent="Control" unique_id=1907080501]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -345.0
+offset_right = 345.0
+offset_bottom = 264.0
+grow_horizontal = 2
+mouse_filter = 2
+texture = ExtResource("3_lkswk")
+expand_mode = 1
+
+[node name="Bunny" type="TextureRect" parent="Control" unique_id=662115126]
+layout_mode = 0
+offset_left = 82.0
+offset_top = 279.0
+offset_right = 330.0
+offset_bottom = 651.0
+mouse_filter = 2
+texture = ExtResource("3_1528r")
+expand_mode = 1
+script = ExtResource("4_gjx2a")
+idle_texture = ExtResource("3_1528r")
+wave_texture = ExtResource("5_10wsy")
+excited_texture = ExtResource("7_42c8i")
+sad_texture = ExtResource("8_mi1ux")
+eat_texture = ExtResource("9_lkswk")
+
+[node name="Music" type="TextureButton" parent="Control" unique_id=1459149113]
+layout_mode = 0
+offset_left = 938.0
+offset_top = 14.0
+offset_right = 1031.0
+offset_bottom = 104.0
+texture_normal = ExtResource("8_xygk0")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="Sound" type="TextureButton" parent="Control" unique_id=150503720]
+layout_mode = 0
+offset_left = 1045.0
+offset_top = 12.0
+offset_right = 1141.0
+offset_bottom = 103.0
+texture_normal = ExtResource("9_t6ma8")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="Exit" type="TextureButton" parent="Control" unique_id=522146016]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.8133681
+anchor_top = 0.74691355
+anchor_right = 1.4539931
+anchor_bottom = 2.2320166
+offset_right = -604.0
+offset_bottom = -816.0
+grow_horizontal = 0
+grow_vertical = 0
+texture_normal = ExtResource("11_gjx2a")
+ignore_texture_size = true
+stretch_mode = 0
+metadata/_edit_use_anchors_ = true
+
+[node name="Setting" type="TextureButton" parent="Control" unique_id=1965577388]
+layout_mode = 0
+offset_left = 413.0
+offset_top = 511.0
+offset_right = 792.0
+offset_bottom = 614.0
+texture_normal = ExtResource("7_lkswk")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="Explore" type="TextureButton" parent="Control" unique_id=1432365259]
+layout_mode = 0
+offset_left = 381.0
+offset_top = 385.0
+offset_right = 807.0
+offset_bottom = 493.0
+texture_normal = ExtResource("6_mi1ux")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="Start" type="TextureButton" parent="Control" unique_id=1948607012]
+z_index = 10
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 397.0
+offset_top = 264.0
+offset_right = -362.0
+offset_bottom = -282.0
+grow_horizontal = 2
+grow_vertical = 2
+texture_normal = ExtResource("5_42c8i")
+ignore_texture_size = true
+stretch_mode = 0
+
+[connection signal="pressed" from="Control/Exit" to="." method="_on_exit_pressed"]
+[connection signal="pressed" from="Control/Setting" to="." method="_on_setting_pressed"]
+[connection signal="pressed" from="Control/Explore" to="." method="_on_explore_pressed"]
+[connection signal="pressed" from="Control/Start" to="." method="_on_start_pressed"]
